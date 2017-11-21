@@ -8,3 +8,8 @@ ps: a public static factory method != Factory method (why?)
 * A second advantage of static factory methods is that, unlike constructors, they are not required to create a new object each time they’re invoked.
 
 If the instances are controlled, you can make use the operator `==` instead of `equals`, therefore improving performance.
+
+* A third advantage of static factory methods is that, unlike constructors, they can return an object of any subtype of their return type
+
+The API can return objects without making their classes public. 
+Static factory methods form the basis of service provider frameworks, such as the JDBC. 
