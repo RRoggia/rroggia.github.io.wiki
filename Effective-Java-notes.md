@@ -1,0 +1,10 @@
+### Item 1: Consider static factory methods instead of constructors
+* One advantage of static factory methods is that, unlike constructors, they have names.
+
+Class provides a **public static factory method**. It allows to have multiple "constructors" with the same signature.
+
+ps: a public static factory method != Factory method (why?)
+
+* A second advantage of static factory methods is that, unlike constructors, they are not required to create a new object each time they’re invoked.
+
+If the instances are controlled, you can make use the operator `==` instead of `equals`, therefore improving performance.
