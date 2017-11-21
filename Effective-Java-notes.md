@@ -1,4 +1,5 @@
 ### Item 1: Consider static factory methods instead of constructors
+##### Pro
 * One advantage of static factory methods is that, unlike constructors, they have names.
 
 Class provides a **public static factory method**. It allows to have multiple "constructors" with the same signature.
@@ -17,4 +18,6 @@ The API can return objects without making their classes public. Static factory m
 
 From Java 1.7 on, the jvm supports type inference on constructor invocations as well as method invocations.
 
+##### Cons
 * The main disadvantage of providing only static factory methods is that classes without public or protected constructors cannot be subclassed.
+* A second disadvantage of static factory methods is that they are not readily distinguishable from other static methods.
