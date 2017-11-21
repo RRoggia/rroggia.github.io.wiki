@@ -12,3 +12,7 @@ If the instances are controlled, you can make use the operator `==` instead of `
 * A third advantage of static factory methods is that, unlike constructors, they can return an object of any subtype of their return type
 
 The API can return objects without making their classes public. Static factory methods form the basis of service provider frameworks, such as the JDBC. 
+
+* A fourth advantage of static factory methods is that they reduce the verbosity of creating parameterized type instances
+
+Java 1.7 supports type inference on constructor invocations as well as method invocations.
