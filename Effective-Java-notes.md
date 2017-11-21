@@ -16,3 +16,5 @@ The API can return objects without making their classes public. Static factory m
 * A fourth advantage of static factory methods is that they reduce the verbosity of creating parameterized type instances
 
 From Java 1.7 on, the jvm supports type inference on constructor invocations as well as method invocations.
+
+* The main disadvantage of providing only static factory methods is that classes without public or protected constructors cannot be subclassed.
