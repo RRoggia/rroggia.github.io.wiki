@@ -33,5 +33,4 @@ Naming Suggestions
 |getType|Like getInstance, but used when the factory method is in a different class. Type indicates the type of object returned by the factory method.|
 |newType|Like newInstance, but used when the factory method is in a different class. Type indicates the type of object returned by the factory method|
 
-
 ### Item 2: Consider a builder when faced with many constructor parameters
