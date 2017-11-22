@@ -47,3 +47,6 @@ Does not have the option of enforcing consistency merely by checking the validit
 The Builder pattern simulates named optional parameter
 
 Instead of making the desired object directly, the client calls a constructor (or static factory) with all of the required parameters and gets a builder object. Then the client calls setter-like methods on the builder object to set each optional parameter of interest. 
+
+
+### Item 3: Enforce the singleton property with a private constructor or an enum type 
