@@ -41,3 +41,7 @@ It is not scaleable, and the code is verbose.
 * A JavaBean may be in an inconsistent state partway through its construction
 
 Does not have the option of enforcing consistency merely by checking the validity of the constructor parameters
+
+* The Builder pattern simulates named optional parameter
+
+Instead of making the desired object directly, the client calls a constructor (or static factory) with all of the required parameters and gets a builder object. Then the client calls setter-like methods on the builder object to set each optional parameter of interest. 
