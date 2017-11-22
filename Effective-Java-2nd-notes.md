@@ -42,6 +42,8 @@ It is not scaleable, and the code is verbose.
 
 Does not have the option of enforcing consistency merely by checking the validity of the constructor parameters
 
-* The Builder pattern simulates named optional parameter
+*  The Builder pattern is a good choice when designing classes whose constructors or static factories would have more than a handful of parameters
+
+The Builder pattern simulates named optional parameter
 
 Instead of making the desired object directly, the client calls a constructor (or static factory) with all of the required parameters and gets a builder object. Then the client calls setter-like methods on the builder object to set each optional parameter of interest. 
