@@ -34,3 +34,10 @@ Naming Suggestions
 |newType|Like newInstance, but used when the factory method is in a different class. Type indicates the type of object returned by the factory method|
 
 ### Item 2: Consider a builder when faced with many constructor parameters
+*  The telescoping constructor pattern works, but it is hard to write client code when there are many parameters, and harder still to read it. 
+
+It is not scaleable, and the code is verbose.
+
+* A JavaBean may be in an inconsistent state partway through its construction
+
+Does not have the option of enforcing consistency merely by checking the validity of the constructor parameters
