@@ -79,8 +79,6 @@ Although it prevents the class from being subclassed.
 * whenever a class manages its own memory, the programmer should be alert for memory leaks. 
 
 ### Item 7: Avoid finalizers
-*  In Java, the try-finally block is generally used for this purpose
-
-
+* Explicit termination methods are typically used in combination with the try-finally construct to ensure termination. 
 
 
