@@ -52,3 +52,10 @@ Instead of making the desired object directly, the client calls a constructor (o
 ### Item 3: Enforce the singleton property with a private constructor or an enum type 
 
 * Making a class a singleton can make it difficult to test its clients
+
+Protected attribute can ease the test
+
+* a single-element enum type is the best way to implement a singleton.
+
+I did not agree with the misuse of the enum word
+
