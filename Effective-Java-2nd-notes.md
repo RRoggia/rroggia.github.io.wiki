@@ -68,3 +68,8 @@ A subclass can implement it and instantiate it.
 
 *  a class can be made noninstantiable by including a private constructor
 
+Although it prevents the class from being subclassed.
+
+### Item 5: Avoid creating unnecessary objects
+
+
