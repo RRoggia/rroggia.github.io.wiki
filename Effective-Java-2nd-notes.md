@@ -75,6 +75,7 @@ Although it prevents the class from being subclassed.
 * prefer primitives to boxed primitives, and watch out for unintentional autoboxing.
 
 ### Item 6: Eliminate obsolete object references
+* Nulling out object references should be the exception rather than the norm.
 
 
 
