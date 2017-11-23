@@ -59,3 +59,12 @@ Protected attribute can ease the test
 
 I did not agree with the misuse of the enum word
 
+### Item 4: Enforce noninstantiability with a private constructor
+
+* Attempting to enforce noninstantiability by making a class abstract does
+not work
+
+A subclass can implement it and instantiate it.
+
+*  a class can be made noninstantiable by including a private constructor
+
