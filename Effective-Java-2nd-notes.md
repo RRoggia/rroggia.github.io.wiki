@@ -78,6 +78,9 @@ Although it prevents the class from being subclassed.
 * Nulling out object references should be the exception rather than the norm.
 * whenever a class manages its own memory, the programmer should be alert for memory leaks. 
 
+### Item 7: Avoid finalizers
+*  In Java, the try-finally block is generally used for this purpose
+
 
 
 
