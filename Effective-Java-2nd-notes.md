@@ -50,3 +50,5 @@ Instead of making the desired object directly, the client calls a constructor (o
 
 
 ### Item 3: Enforce the singleton property with a private constructor or an enum type 
+
+* Making a class a singleton can make it difficult to test its clients
