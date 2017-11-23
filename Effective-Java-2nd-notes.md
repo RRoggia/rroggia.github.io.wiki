@@ -71,5 +71,11 @@ A subclass can implement it and instantiate it.
 Although it prevents the class from being subclassed.
 
 ### Item 5: Avoid creating unnecessary objects
+* Take care with instantiation of strings and start to make more use of the static method.
+* prefer primitives to boxed primitives, and watch out for unintentional autoboxing.
+
+### Item 6: Eliminate obsolete object references
+
+
 
 
