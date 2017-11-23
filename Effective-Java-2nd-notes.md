@@ -76,6 +76,7 @@ Although it prevents the class from being subclassed.
 
 ### Item 6: Eliminate obsolete object references
 * Nulling out object references should be the exception rather than the norm.
+* whenever a class manages its own memory, the programmer should be alert for memory leaks. 
 
 
 
