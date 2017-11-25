@@ -51,7 +51,7 @@ you lose true technology heterogeneity
 
 the ease with which you can scale parts of your system independently from each other is curtailed
 
-redeploying the entire process, so your ability to deploy changes in isolation is reduced. 
+unless you’re using dynamically linked libraries, you cannot deploy a new library without redeploying the entire process, so your ability to deploy changes in isolation is reduced
 
 Services can and should make heavy use of third-party libraries to reuse common code. But they don’t get us all the way there.
 
