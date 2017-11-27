@@ -1,1 +1,2 @@
 [Chapter 1 - Microservices](https://github.com/RRoggia/rroggia.github.io/wiki/Chapter1-Microservices)
+[Chapter 2 - How to Model Services](https://github.com/RRoggia/rroggia.github.io/wiki/Chapter3-How-to-Model-Services)
