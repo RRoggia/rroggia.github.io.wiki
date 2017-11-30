@@ -8,7 +8,9 @@ When services are loosely coupled, a change to one service should not require a 
 We want related behavior to sit together, and unrelated behavior to sit elsewhere.
 we want to be able to change it in one place, and release that change as soon as possible.
 
-# Modules and Services
+# The Bounded Context
+
+### Modules and Services
 
 When starting out, however, keep a new system on the more monolithic side; getting service boundaries wrong can be costly, so waiting for things to stabilize as you get to grips with a new domain is sensible.
 
