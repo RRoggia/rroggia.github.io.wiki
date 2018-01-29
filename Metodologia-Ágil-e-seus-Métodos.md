@@ -14,7 +14,7 @@ Se as palavras _"rápido, eficiência, eficácia, qualidade"_ passaram pela sua 
 
 Ainda tentando esclarecer o escopo do que é uma metodologia ágil, se pensou em _"Scrum, Extreme Programming, DSDM, RAD, <insira aqui o nome de um método ágil>"_. Esses são nomes de métodos ágeis, a implementação/execução dos pilares e princípios que descrevem a metodologia ágil.
 
-Então, Quais são os princípios que descrevem a metodologia ágil?
+Então, Quais são os pilares que descrevem a metodologia ágil?
 * **Indivíduos e interações** mais que processos e ferramentas
 * **Software em funcionamento** mais que documentação abrangente
 * **Colaboração com o cliente** mais que negociação de contratos
