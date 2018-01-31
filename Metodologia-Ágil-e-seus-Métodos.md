@@ -14,7 +14,7 @@ Se as palavras _"rápido, eficiência, eficácia, qualidade"_ passaram pela sua 
 
 Ainda tentando esclarecer o escopo do que é uma metodologia ágil, se pensou em _"Scrum, Extreme Programming, DSDM, RAD, <insira aqui o nome de um método ágil>"_. Esses são nomes de métodos ágeis, a implementação/execução dos valores e princípios que descrevem a metodologia ágil.
 
-**A metodologia ágil é uma série de valores e princípios que devem ter prioridade durante o desenvolvimento de software.** A metodologia em si não define processos ou práticas especificas, ela foca **no que** ao invés do **como**. 
+**A metodologia ágil é um conjunto de valores e princípios que devem ter prioridade durante o desenvolvimento de software.** A metodologia em si não define processos ou práticas especificas, ela foca **no que** ao invés do **como**. 
 
 Os valores e princípios surgiram na década de 90 a partir do manifesto ágil. Esse documento é o resultado de uma reunião entre vários engenheiros de software que aplicavam outras técnicas que não o então padrão para o desenvolvimento de software. Os valores assim como os pilares podem ser acessados no site [agilemanifesto](http://agilemanifesto.org/).
 
