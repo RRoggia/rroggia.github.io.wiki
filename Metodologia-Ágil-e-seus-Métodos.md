@@ -16,7 +16,7 @@ Ainda tentando esclarecer o escopo do que é uma metodologia ágil, se pensou em
 
 **A metodologia ágil é um conjunto de valores e princípios que devem ter prioridade durante o desenvolvimento de software.** A metodologia em si não define processos ou práticas especificas, ela foca **no que** ao invés do **como**. 
 
-Os valores e princípios surgiram na década de 90 a partir do manifesto ágil. Esse documento é o resultado de uma reunião entre vários engenheiros de software que aplicavam outras técnicas que não o então padrão para o desenvolvimento de software. Os valores assim como os pilares podem ser acessados no site [agilemanifesto](http://agilemanifesto.org/).
+Os valores e princípios surgiram na década de 90 a partir do manifesto ágil. Esse documento é o resultado de uma reunião entre vários engenheiros de software que não estavam contentes com o algumas das praticas aplicadas no métodos usados durante o desenvolvimento de software. Os valores assim como os pilares podem ser acessados no site [agilemanifesto](http://agilemanifesto.org/).
 
 Então, Quais são os valores que a metodologia ágil prioriza?
 * **Indivíduos e interações** mais que processos e ferramentas
