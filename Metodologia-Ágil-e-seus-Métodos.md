@@ -25,7 +25,11 @@ A maneira e a complexidade da criação de computadores e software reduziu drast
 
 Em resumo o método cascata tenta antes do começo do projeto entender todas as necessidades do cliente e planejar todas as etapas necessárias para cumpri-las. Uma etapa só pode começar com o termino da anterior e as mudanças no escopo do projeto não são muito bem vistas.
 
-No panorama atual, de um mundo conectado, altamente dependente de tecnologia, e principalmente dada que a velocidade da mudança é muito alta o método cascata é muito rígido para garantir o resultado no tempo esperado.
+Parece um bom plano, e ele funcionou e ainda funciona para alguns cenários, o problema é que no panorama atual, de um mundo conectado, altamente dependente de tecnologia, e principalmente dada que a velocidade da mudança é muito alta o método cascata é muito rígido para acompanhar os passos da mudança. O que geralmente acaba acontecendo é que o cliente acaba não sabendo de antemão o que ele precisa, ou ele pode acabar mudando de ideia durante o de correr do projeto, o planejamento dificilmente é capaz de prever todas as adversidades que serão encontradas durante o projeto, no termino das etapas é bastante provável a necessidade de voltar para etapa anterior por causa de erros, e se ainda assim o projeto conseguir ser entregue é bastante provável que não seja aquilo que o cliente esperava em primeiro lugar.
+
+O primeiro valor que a metodologia ágil aplica ajuda a reduzir grande parte dos problemas citados acima. A criação de software deve ser feita de forma iterativa.
+
+
 
 
 
