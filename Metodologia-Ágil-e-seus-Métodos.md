@@ -20,6 +20,15 @@ Os valores e princípios surgiram na década de 90 a partir do manifesto ágil. 
 
 Então, Quais são os valores que a metodologia ágil prioriza?
 * **Indivíduos e interações** mais que processos e ferramentas
+
+A maneira e a complexidade da criação de computadores e software reduziu drasticamente da década de 40, data que teve as primeiras maquinas de proposito geral construídas, até os dias de hoje. Dado que era muito caro criar e alterar os software que era executado nessas maquinas, foi necessário a criação de processos que engessaram a criação de software. Esses processo convergiram para o que hoje nós conhecemos como o método cascata.
+
+Em resumo o método cascata tenta antes do começo do projeto entender todas as necessidades do cliente e planejar todas as etapas necessárias para cumpri-las. Uma etapa só pode começar com o termino da anterior e as mudanças no escopo do projeto não são muito bem vistas.
+
+No panorama atual, de um mundo conectado, altamente dependente de tecnologia, e principalmente dada que a velocidade da mudança é muito alta o método cascata é muito rígido para garantir o resultado no tempo esperado.
+
+
+
 * **Software em funcionamento** mais que documentação abrangente
 * **Colaboração com o cliente** mais que negociação de contratos
 * **Responder a mudanças** mais que seguir um plano
