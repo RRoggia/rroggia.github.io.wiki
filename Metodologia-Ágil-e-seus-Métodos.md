@@ -35,6 +35,11 @@ Muitas vezes os nossos clientes não sabem o que querem, ou não tem total noç�
 
 * **Responder a mudanças** mais que seguir um plano
 
+No texto de Agatha Christie onde ela descreve o passado, presente e futuro, essa é a definição de futuro:
+> O futuro, obscuro e incerto, para o qual são feitos inúmeros planos interessantes, quanto mais ousados e improváveis melhor. já que - como nada sera conforme o esperado - teremos, ao menos, nos divertido enquanto planejávamos.
+
+Dificilmente é seguro afirmar que nosso planejamento não irá sofrer mudanças com o passar do tempo. A metodologia ágil aceita as mudanças como parte do fluxo de um projeto, e por esperar que elas aconteçam ela permite uma reação mais rápida quando elas vierem.
+
 # Por que usar a Metodologias Ágil
 A maneira e a complexidade da criação de computadores e software reduziu drasticamente da década de 40, data que teve as primeiras maquinas de proposito geral construídas, até os dias de hoje. Dado que era muito caro criar e alterar os software que era executado nessas maquinas, foi necessário a criação de processos que engessaram a criação de software. Esses processo convergiram para o que hoje nós conhecemos como o método cascata.
 
