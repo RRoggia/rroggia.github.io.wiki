@@ -27,7 +27,7 @@ Ou seja, mais importante do que ter um gráfico bonito em uma ferramenta demonst
 
 O que de fato vai garantir o **valor ao cliente é o software funcionando** e não a documentação do produto. O software muda e com frequência, é preciso reduzir as práticas que diminuam a velocidade do desenvolvimento do produto, permitindo que ele evolua com o tempo.
 
-A documentação em projetos tem um papel importante de garantir que as informações necessárias estarão disponíveis a acesso de todos e em qualquer momento do tempo de um projeto(e mesmo depois dele), ou seja, ela **é parte da gestão de conhecimento**. 
+A documentação em projetos tem um papel importante de garantir que as informações necessárias estarão disponíveis a acesso de todos e em qualquer momento do tempo de um projeto(e mesmo depois dele), ou seja, ela **é parte da gestão de conhecimento**. Porem, é preciso tomar cuidado para a documentação não se tornar muito abrangente, pois é difícil investir tempo para mante-la atualizada e relevante sem impactar os cronogramas do projeto.
 
 * **Colaboração com o cliente** mais que negociação de contratos
 * **Responder a mudanças** mais que seguir um plano
