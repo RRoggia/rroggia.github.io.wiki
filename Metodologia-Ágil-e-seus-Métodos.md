@@ -21,20 +21,23 @@ Os valores e princípios surgiram na década de 90 a partir do manifesto ágil. 
 Então, Quais são os valores que a metodologia ágil prioriza?
 * **Indivíduos e interações** mais que processos e ferramentas
 
-A maneira e a complexidade da criação de computadores e software reduziu drasticamente da década de 40, data que teve as primeiras maquinas de proposito geral construídas, até os dias de hoje. Dado que era muito caro criar e alterar os software que era executado nessas maquinas, foi necessário a criação de processos que engessaram a criação de software. Esses processo convergiram para o que hoje nós conhecemos como o método cascata.
-
-Em resumo o método cascata tenta antes do começo do projeto entender todas as necessidades do cliente e planejar todas as etapas necessárias para cumpri-las. Uma etapa só pode começar com o termino da anterior (a representação se assemelha a uma cascata, por isso o nome) e as mudanças no escopo do projeto não são muito bem vistas.
-
-Parece um bom plano, e ele funcionou e ainda funciona para alguns cenários, o problema é que no panorama atual, de uma sociedade conectado, altamente dependente de tecnologia, e principalmente dada que a velocidade da mudança é muito alta o método cascata é muito rígido para acompanhar os passos da mudança. O que geralmente acaba acontecendo é que o cliente acaba não sabendo de antemão o que ele precisa, ou ele pode acabar mudando de ideia durante o de correr do projeto, o planejamento dificilmente é capaz de prever todas as adversidades que serão encontradas durante o projeto, no termino das etapas é bastante provável a necessidade de voltar para etapa anterior por causa de erros, e se ainda assim o projeto conseguir ser entregue é bastante provável que não seja aquilo que o cliente esperava em primeiro lugar.
-
-O primeiro valor que a metodologia ágil aplica ajuda a reduzir grande parte dos problemas citados acima. A criação de software deve ser feita de forma iterativa.
-
-
-
-
+Ou seja, mais importante do que ter um gráfico bonito em uma ferramenta demonstrando os processos e datas, é garantir que os indivíduos que participam do projeto tenham **autonomia** para tomar as decisões necessárias, que a **comunicação** precisa ser transparente e assim como a **colaboração** precisa ser incentivada.
 
 * **Software em funcionamento** mais que documentação abrangente
 * **Colaboração com o cliente** mais que negociação de contratos
 * **Responder a mudanças** mais que seguir um plano
+
+# Por que usar a Metodologias Ágil
+A maneira e a complexidade da criação de computadores e software reduziu drasticamente da década de 40, data que teve as primeiras maquinas de proposito geral construídas, até os dias de hoje. Dado que era muito caro criar e alterar os software que era executado nessas maquinas, foi necessário a criação de processos que engessaram a criação de software. Esses processo convergiram para o que hoje nós conhecemos como o método cascata.
+
+Em resumo o método cascata tenta antes do começo do projeto entender todas as necessidades do cliente e planejar todas as etapas necessárias para cumpri-las. Uma etapa só pode começar com o termino da anterior (a representação se assemelha a uma cascata, por isso o nome) e as mudanças no escopo do projeto não são muito bem vistas.
+
+Diferente do que existia nos primórdios da computação, o mundo se conectou na internet e a velocidade da informação se tornou praticamente instantânea e com isso a velocidade da mudança tornou, em muitos casos, impraticável o uso do método cascata. Isso se torna claro ao ver os dados apresentados pelo CHAOS Report:
+
+
+
+O que geralmente acaba acontecendo é que o cliente acaba não sabendo de antemão o que ele precisa, ou ele pode acabar mudando de ideia durante o de correr do projeto, o planejamento dificilmente é capaz de prever todas as adversidades que serão encontradas durante o projeto, no termino das etapas é bastante provável a necessidade de voltar para etapa anterior por causa de erros, e se ainda assim o projeto conseguir ser entregue é bastante provável que não seja aquilo que o cliente esperava em primeiro lugar.
+
+
 
 
