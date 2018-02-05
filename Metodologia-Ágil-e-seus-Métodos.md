@@ -30,6 +30,9 @@ O que de fato vai garantir o **valor ao cliente é o software funcionando** e n�
 A documentação em projetos tem um papel importante de garantir que as informações necessárias estarão disponíveis a acesso de todos e em qualquer momento do tempo de um projeto(e mesmo depois dele), ou seja, ela **é parte da gestão de conhecimento**. Porem, é preciso tomar cuidado para a documentação não se tornar muito abrangente, pois é difícil investir tempo para mante-la atualizada e relevante sem impactar os cronogramas do projeto.
 
 * **Colaboração com o cliente** mais que negociação de contratos
+
+Muitas vezes os nossos clientes não sabem o que querem, ou não tem total noção de como podemos ajuda-los. Trazendo o o cliente para colaborar durante o projeto ajuda a diminuir a distancia entre o resultado esperado por ele e o resultado alcançado. Alem disso, com a colaboração frequente do cliente é possível re-alinhar as entregas do projeto de acordo com as necessidades dele.
+
 * **Responder a mudanças** mais que seguir um plano
 
 # Por que usar a Metodologias Ágil
