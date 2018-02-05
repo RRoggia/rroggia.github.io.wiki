@@ -3,8 +3,8 @@
 **Contexto**: Realidade de educação profissional, projetos da área de TI e robótica, além dos processos administrativos.
 
 O meu intuito em relação a esse texto é esclarecer os três tópicos abaixo:
-* O que é a Metodologias Ágil.
-* Por que usar a Metodologias Ágil.
+* O que é a Metodologias Ágil
+* Por que usar a Metodologias Ágil
 * Como usar um Método Ágil (Scrum)
 
 #  O que é a Metodologia Ágil
@@ -23,9 +23,9 @@ Então, Quais são os valores que a metodologia ágil prioriza?
 
 A maneira e a complexidade da criação de computadores e software reduziu drasticamente da década de 40, data que teve as primeiras maquinas de proposito geral construídas, até os dias de hoje. Dado que era muito caro criar e alterar os software que era executado nessas maquinas, foi necessário a criação de processos que engessaram a criação de software. Esses processo convergiram para o que hoje nós conhecemos como o método cascata.
 
-Em resumo o método cascata tenta antes do começo do projeto entender todas as necessidades do cliente e planejar todas as etapas necessárias para cumpri-las. Uma etapa só pode começar com o termino da anterior e as mudanças no escopo do projeto não são muito bem vistas.
+Em resumo o método cascata tenta antes do começo do projeto entender todas as necessidades do cliente e planejar todas as etapas necessárias para cumpri-las. Uma etapa só pode começar com o termino da anterior (a representação se assemelha a uma cascata, por isso o nome) e as mudanças no escopo do projeto não são muito bem vistas.
 
-Parece um bom plano, e ele funcionou e ainda funciona para alguns cenários, o problema é que no panorama atual, de um mundo conectado, altamente dependente de tecnologia, e principalmente dada que a velocidade da mudança é muito alta o método cascata é muito rígido para acompanhar os passos da mudança. O que geralmente acaba acontecendo é que o cliente acaba não sabendo de antemão o que ele precisa, ou ele pode acabar mudando de ideia durante o de correr do projeto, o planejamento dificilmente é capaz de prever todas as adversidades que serão encontradas durante o projeto, no termino das etapas é bastante provável a necessidade de voltar para etapa anterior por causa de erros, e se ainda assim o projeto conseguir ser entregue é bastante provável que não seja aquilo que o cliente esperava em primeiro lugar.
+Parece um bom plano, e ele funcionou e ainda funciona para alguns cenários, o problema é que no panorama atual, de uma sociedade conectado, altamente dependente de tecnologia, e principalmente dada que a velocidade da mudança é muito alta o método cascata é muito rígido para acompanhar os passos da mudança. O que geralmente acaba acontecendo é que o cliente acaba não sabendo de antemão o que ele precisa, ou ele pode acabar mudando de ideia durante o de correr do projeto, o planejamento dificilmente é capaz de prever todas as adversidades que serão encontradas durante o projeto, no termino das etapas é bastante provável a necessidade de voltar para etapa anterior por causa de erros, e se ainda assim o projeto conseguir ser entregue é bastante provável que não seja aquilo que o cliente esperava em primeiro lugar.
 
 O primeiro valor que a metodologia ágil aplica ajuda a reduzir grande parte dos problemas citados acima. A criação de software deve ser feita de forma iterativa.
 
