@@ -42,9 +42,9 @@ Em resumo o método cascata tenta antes do começo do projeto entender todas as 
 
 Diferente do que existia nos primórdios da computação, o mundo se conectou na internet e a velocidade da informação se tornou praticamente instantânea e com isso a velocidade da mudança tornou, em muitos casos, impraticável o uso do método cascata. Isso se torna claro ao ver os dados apresentados pelo CHAOS Report:
 
+_adicionar gráficos_
 
-
-O que geralmente acaba acontecendo é que o cliente acaba não sabendo de antemão o que ele precisa, ou ele pode acabar mudando de ideia durante o de correr do projeto, o planejamento dificilmente é capaz de prever todas as adversidades que serão encontradas durante o projeto, no termino das etapas é bastante provável a necessidade de voltar para etapa anterior por causa de erros, e se ainda assim o projeto conseguir ser entregue é bastante provável que não seja aquilo que o cliente esperava em primeiro lugar.
+O que os dados representam são clientes que não sabem de antemão do que eles precisam, ou eles podem acabar mudando de ideia durante o de correr do projeto, o planejamento dificilmente é capaz de prever todas as adversidades que serão encontradas durante o projeto, no termino das etapas é bastante provável a necessidade de voltar para etapa anterior por causa de erros, e se ainda assim o projeto conseguir ser entregue é bastante provável que não seja aquilo que o cliente esperava em primeiro lugar.
 
 
 
