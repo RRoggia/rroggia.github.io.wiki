@@ -37,12 +37,10 @@ Nosso principal objetivo é a **satisfação do cliente** através de entregas p
 
 * **Responder a mudanças** mais que seguir um plano
 
-No texto de Agatha Christie onde ela descreve o passado, presente e futuro, essa é a definição de futuro:
-> O futuro, obscuro e incerto, para o qual são feitos inúmeros planos interessantes, quanto mais ousados e improváveis melhor. já que - como nada sera conforme o esperado - teremos, ao menos, nos divertido enquanto planejávamos.
+Em um trecho da autobiografia da Agatha Christie onde ela descreve o sobre as três partes da vida, ela define, na minha opinião, muitíssimo bem o futuro:
+> O futuro, obscuro e incerto, para o qual são feitos inúmeros planos interessantes, quanto mais ousados e improváveis melhor. já que - **como nada sera conforme o esperado** - teremos, ao menos, nos divertido enquanto planejávamos.
 
-Dificilmente é seguro afirmar que nosso planejamento não irá sofrer mudanças com o passar do tempo. A metodologia ágil aceita as mudanças como parte do fluxo de um projeto, e por esperar que elas aconteçam ela permite uma reação mais rápida quando elas vierem.
-
-Portanto, é preciso **aceitar as mudanças de requerimentos e prioridades** durante o projeto. Isso pode garantir uma vantagem comercial pro nosso cliente.
+Mesmo o melhor planejamento sob as melhores circunstancias está disposto a sofrer mudanças ou contratempos, a metodologia ágil aceita esse fato. **Mudanças devem ser aceitas em qualquer momento do projeto**, mesmo no fim dele. O quão rápido estamos aptos para reagir a essa mudança pode garantir uma vantagem comercial pro nosso cliente. **Através de entregas menores, almejando a simplicidade, em etapas curtas(de algumas semanas) e com feedback frequente dos clientes é possível responder mais rápido as mudanças**.
 
 # Por que usar a Metodologias Ágil
 A maneira e a complexidade da criação de computadores e software reduziu drasticamente da década de 40, data que teve as primeiras maquinas de proposito geral construídas, até os dias de hoje. Dado que era muito caro criar e alterar os software que era executado nessas maquinas, foi necessário a criação de processos que engessaram a criação de software. Esses processo convergiram para o que hoje nós conhecemos como o método cascata.
