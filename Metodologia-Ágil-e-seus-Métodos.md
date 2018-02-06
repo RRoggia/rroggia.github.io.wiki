@@ -27,9 +27,9 @@ Ou seja, mais importante do que ter um gráfico bonito em uma ferramenta demonst
 
 * **Software em funcionamento** mais que documentação abrangente
 
-O que de fato vai garantir o **valor ao cliente é o software funcionando** e não a documentação do produto. O software muda e com frequência, é preciso reduzir as práticas que diminuam a velocidade do desenvolvimento do produto, permitindo que ele evolua com o tempo.
+O que de fato vai garantir o **valor ao cliente é o software funcionando** e não a documentação do produto. O software muda e com frequência, é preciso reduzir as práticas que diminuam a velocidade do desenvolvimento do produto, permitindo que ele evolua com o tempo. A **medida de progresso de um projeto são as entregas**, portanto, é preciso de entregas **menores, com mais frequência e com aquilo que o cliente mais precisa**. É isso que muitas vezes da a sensação de agilidade nas entregas.
 
-A documentação em projetos tem um papel importante de garantir que as informações necessárias estarão disponíveis a acesso de todos e em qualquer momento do tempo de um projeto(e mesmo depois dele), ou seja, ela **é parte da gestão de conhecimento**. Porem, é preciso tomar cuidado para a documentação não se tornar muito abrangente, pois é difícil investir tempo para mante-la atualizada e relevante sem impactar os cronogramas do projeto.
+É importante notar, que o caminho mais rápido para a entrega, nunca é através de atalhos duvidosos. Entregar um produto com baixa qualidade, ou cortar etapas de um projeto podem garantir uma entrega, mas a longo prazo o custo de manutenção é sempre maior e cria uma bola de neve que impede o desenvolvimento do projeto.
 
 * **Colaboração com o cliente** mais que negociação de contratos
 
