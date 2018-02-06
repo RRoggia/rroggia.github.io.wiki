@@ -42,6 +42,8 @@ Em um trecho da autobiografia da Agatha Christie onde ela descreve o sobre as tr
 
 Mesmo o melhor planejamento sob as melhores circunstancias está disposto a sofrer mudanças ou contratempos, a metodologia ágil aceita esse fato. **Mudanças devem ser aceitas em qualquer momento do projeto**, mesmo no fim dele. O quão rápido estamos aptos para reagir a essa mudança pode garantir uma vantagem comercial pro nosso cliente. **Através de entregas menores, almejando a simplicidade, em etapas curtas(de algumas semanas) e com feedback frequente dos clientes é possível responder mais rápido as mudanças**.
 
+Sumarizando, a metodologia ágil **é um conjunto de valores e princípios que definem a colaboração e empoderamento de todos os indivíduos envolvidos no projeto (clientes inclusos) e ciclos curtos que visam a entrega de software funcional com excelência técnica, simplicidade e reação a mudanças do planejamento como prioridades do projeto.**
+
 # Por que usar a Metodologias Ágil
 A maneira e a complexidade da criação de computadores e software reduziu drasticamente da década de 40, data que teve as primeiras maquinas de proposito geral construídas, até os dias de hoje. Dado que era muito caro criar e alterar os software que era executado nessas maquinas, foi necessário a criação de processos que engessaram a criação de software. Esses processo convergiram para o que hoje nós conhecemos como o método cascata.
 
