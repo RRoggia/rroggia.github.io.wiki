@@ -33,7 +33,7 @@ O que de fato vai garantir o **valor ao cliente é o software funcionando** e n�
 
 * **Colaboração com o cliente** mais que negociação de contratos
 
-Nosso principal objetivo é a **satisfação do cliente** através de entregas pequenas com um alto valor de retorno para ele. Muitas vezes os nossos clientes não sabem o que querem, ou não tem total noção de como podemos ajuda-los. Com a colaboração do cliente na criação do produto, é fácil identificar as entregas mais relevantes para ele, re-alinhar as entregas de acordo com as necessidades dele, ele entende melhor o que ele precisa e como podemos ajuda-lo, e os feedbacks dele ajudam na melhoria do produto, assim , diminuindo a distancia entre o resultado esperado e o entregue.
+Nosso principal objetivo é a **satisfação do cliente** através de entregas pequenas com um alto valor de retorno para ele. Muitas vezes os nossos clientes não sabem o que querem, ou não tem total noção de como podemos ajuda-los. Com a colaboração do cliente na criação do produto, é fácil **identificar as entregas mais relevantes** para ele, **re-alinhar as entregas** de acordo com as necessidades dele, ele entende melhor o que ele precisa e como podemos ajuda-lo, e os feedbacks dele **ajudam na melhoria do produto**, assim , **diminuindo a distancia entre o resultado esperado e o entregue**.
 
 * **Responder a mudanças** mais que seguir um plano
 
