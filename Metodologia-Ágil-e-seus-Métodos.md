@@ -21,7 +21,9 @@ Os valores e princípios surgiram na década de 90 a partir do manifesto ágil. 
 Então, Quais são os valores que a metodologia ágil prioriza?
 * **Indivíduos e interações** mais que processos e ferramentas
 
-Ou seja, mais importante do que ter um gráfico bonito em uma ferramenta demonstrando os processos e datas, é garantir que os indivíduos que participam do projeto tenham **autonomia** para tomar as decisões necessárias, que a **comunicação** precisa ser transparente e assim como a **colaboração** precisa ser incentivada.
+Ou seja, mais importante do que ter um gráfico bonito em uma ferramenta demonstrando os processos e datas, é garantir que os indivíduos que participam do projeto tenham **autonomia** para tomar as decisões necessárias,que dentro dos seus times eles possam se **auto-organizar**, que a **comunicação** precisa ser transparente e assim como a **colaboração** precisa ser incentivada.
+
+É necessário **motivar** os indivíduos envolvidos na entrega de software, com um **ambiente agradável e as ferramentas necessárias** para fazer o trabalho. O ritmo de trabalho deve ser de tal maneira que seja **sustentável** indefinidamente pelos colaboradores e que permita a busca pela **excelência técnica**.
 
 * **Software em funcionamento** mais que documentação abrangente
 
