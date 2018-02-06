@@ -33,7 +33,7 @@ O que de fato vai garantir o **valor ao cliente é o software funcionando** e n�
 
 * **Colaboração com o cliente** mais que negociação de contratos
 
-Muitas vezes os nossos clientes não sabem o que querem, ou não tem total noção de como podemos ajuda-los. Trazendo o o cliente para colaborar durante o projeto ajuda a diminuir a distancia entre o resultado esperado por ele e o resultado alcançado. Alem disso, com a colaboração frequente do cliente é possível re-alinhar as entregas do projeto de acordo com as necessidades dele.
+Nosso principal objetivo é a **satisfação do cliente** através de entregas pequenas com um alto valor de retorno para ele. Muitas vezes os nossos clientes não sabem o que querem, ou não tem total noção de como podemos ajuda-los. Com a colaboração do cliente na criação do produto, é fácil identificar as entregas mais relevantes para ele, re-alinhar as entregas de acordo com as necessidades dele, ele entende melhor o que ele precisa e como podemos ajuda-lo, e os feedbacks dele ajudam na melhoria do produto, assim , diminuindo a distancia entre o resultado esperado e o entregue.
 
 * **Responder a mudanças** mais que seguir um plano
 
@@ -41,6 +41,8 @@ No texto de Agatha Christie onde ela descreve o passado, presente e futuro, essa
 > O futuro, obscuro e incerto, para o qual são feitos inúmeros planos interessantes, quanto mais ousados e improváveis melhor. já que - como nada sera conforme o esperado - teremos, ao menos, nos divertido enquanto planejávamos.
 
 Dificilmente é seguro afirmar que nosso planejamento não irá sofrer mudanças com o passar do tempo. A metodologia ágil aceita as mudanças como parte do fluxo de um projeto, e por esperar que elas aconteçam ela permite uma reação mais rápida quando elas vierem.
+
+Portanto, é preciso **aceitar as mudanças de requerimentos e prioridades** durante o projeto. Isso pode garantir uma vantagem comercial pro nosso cliente.
 
 # Por que usar a Metodologias Ágil
 A maneira e a complexidade da criação de computadores e software reduziu drasticamente da década de 40, data que teve as primeiras maquinas de proposito geral construídas, até os dias de hoje. Dado que era muito caro criar e alterar os software que era executado nessas maquinas, foi necessário a criação de processos que engessaram a criação de software. Esses processo convergiram para o que hoje nós conhecemos como o método cascata.
