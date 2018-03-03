@@ -90,6 +90,42 @@ Hypermedia is a concept whereby a piece of content contains links to various oth
 As long as these implicit contracts between the customer and the website are still met, changes don’t need to be breaking changes.
 
 One of the downsides is that this navigation of controls can be quite chatty, as the client needs to follow links to find the operation it wants to perform.
+### JSON, XML, or Something Else?
+
+and REST over HTTP lets us use a variety of formats.
+
+JSON is a much more popular content type for services that work over HTTP.
+
+We aren’t limited to these two formats, of course. We can send pretty much anything over HTTP if we want, even binary. 
+
+### Beware Too Much Convenience
+
+One pattern I saw used effectively by one of our teams was to delay the implementation of proper persistence for the microservice, until the interface had stabilized enough. For an interim period, entities were just persisted in a file on local disk, which is obviously not a suitable long-term solution.
+
+### Downsides to REST Over HTTP
+
+you cannot easily generate a client stub for your REST over HTTP application protocol like you can with RPC.
+
+A more minor point is that some web server frameworks don’t actually support all the HTTP verbs well
+
+REST over HTTP payloads can actually be more compact than SOAP because it supports alternative formats like JSON or even binary, but it will still be nowhere near as lean a binary protocol as Thrift might be.
+
+The overhead of HTTP for each request may also be a concern for low-latency requirements
+
+# Implementing Asynchronous Event-Based Collaboration
+
+### Technology Choices
+
+There are two main parts we need to consider here: a way for our microservices to emit events, and a way for our consumers to find out those events have happened.
+
+Traditionally, message brokers like RabbitMQ try to handle both problems. Producers use an API to publish an event to the broker. The broker handles subscriptions, allowing consumers to be informed when an event arrives. These brokers can even handle the state of consumers, for example by helping keep track of what messages they have seen before.
+
+But once it does, it can be an incredibly effective way to implement loosely coupled, event-driven architectures.
+
+Another approach is to try to use HTTP as a way of propagating events. ATOM is a RESTcompliant specification that defines semantics (among other things) for publishing feeds of resources.
+
+### Complexities of Asynchronous Architectures
+
 
 
 
