@@ -126,6 +126,21 @@ Another approach is to try to use HTTP as a way of propagating events. ATOM is a
 
 ### Complexities of Asynchronous Architectures
 
+Event-driven architectures seem to lead to significantly more decoupled, scalable systems. And they can. But these programming styles do lead to an increase in complexity.
+
+But we also realized we needed a way to view, and potentially replay, these bad messages.
+
+Ensure you have good monitoring in place, and strongly consider the use of correlation IDs, which allow you to trace requests across process boundaries.
+
+# Services as State Machines
+
+Having the lifecycle of key domain concepts explicitly modeled like this is pretty powerful. Not only do we have one place to deal with collisions of state (e.g., someone trying to update a customer that has already been removed), but we also have a place to attach behavior based on those state changes
+
+# Reactive Extensions
+
+As you find yourself making more service calls, especailly when making multiple calls to perform a single operation, take a look at the reactive extensions for your chosen technology stack.
+
+
 
 
 
