@@ -188,3 +188,51 @@ The thing we want to avoid is forcing consumers to upgrade in lockstep with us, 
 This meant that we were actually coexisting three different versions of the endpoint. This is not something I’d recommend! Keeping all the code around and the associated testing required to ensure they all worked was absolutely an additional burden
 
 ### Use Multiple Concurrent Service Versions
+
+Another versioning solution often cited is to have different versions of the service live at once, and for older consumers to route their traffic to the older version, with newer versions seeing the new one
+
+now have to fix and deploy two different sets of services.
+
+I have to branch the codebase for my service, and this is always problematic
+
+need smarts to handle directing consumers to the right microservice. 
+
+# User Interface
+
+The user interface, after all, is where we’ll be pulling all these microservices together into something that makes sense to our customers.
+
+### Towards Digital
+
+The understanding that we cannot predict exactly how a customer might end up interacting with our company has driven adoption of more granular APIs, like those delivered by microservices
+
+### Constraints
+
+So, although our core services — our core offering — might be the same, we need a way to adapt them for the different constraints that exist for each type of interface.
+
+### API Composition
+
+First, we have little ability to tailor the responses for different sorts of devices
+
+This communication could also be fairly chatty. Opening lots of calls directly to services can be quite intensive for mobile devices, and could be a very inefficient use of a customer’s mobile plan!
+
+### UI Fragmentation Composition
+
+Rather than having our UI make API calls and map everything back to UI controls, we could have our services provide parts of the UI directly, and then just pull these fragments in to create a UI
+
+These coarser-grained fragments are served up from server-side apps that are in turn making the appropriate API calls
+
+Users want to have a seamless experience, not to feel that different parts of the interface work in different ways, or present a different design language
+
+Sometimes the capabilities offered by a service do not fit neatly into a widget or a page
+
+### Backends for Frontend
+
+is to have a server-side aggregation endpoint, or API gateway
+
+This can marshal multiple backend calls, vary and aggregate content if needed for different devices, and serve it up,
+
+The problem that can occur is that normally we’ll have one giant layer for all our services. This leads to everything being thrown in together, and suddenly we start to lose isolation of our various user interfaces, limiting our ability to release them independently
+
+### A Hybrid Approach
+
+I could see an organization adopting the approach of fragment-based assembly to create a website, but using a backends-for-frontends approach when it comes to its mobile application. The key point is that we need to retain cohesion of the underlying capabilities that we offer our users.
